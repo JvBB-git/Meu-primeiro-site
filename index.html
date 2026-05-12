@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha pagina web</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">    
+    <link rel="stylesheet" href="arquivo.css">
+    <script src="perfil.js" defer></script>
+
+</head>
+<body>
+    <header class="cabeçalho" id="topo">
+        <h1>João Vitor Batista Borges</h1>
+        <nav class="perfil-hero__nav" aria-label="Ir para seção">
+            <a href="#sobre mim">Sobre</a>
+            <a href="#Habilidades">Habilidades</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main class="perfil-main" id="sobre mim">
+        <section class="cartao">
+            <h2>Sobre mim</h2>
+            <p>Cursando Bacharelado em sistemas de informação - UFU, Monte carmelo</p>
+            <img src="minha foto.jpeg" alt="Minha Foto" width="250px" height="200px" class="perfil-foto">
+        </section>
+
+        <section class="cartao" id="Habilidades">
+            <h2>Habilidades</h2>
+             <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Javascript</li>
+                <li>Github</li>
+             </ul>
+        </section>
+    </main> 
+
+    <footer class="perfil-rodape" id="contato">
+        <h2 id="contato tabela">Contatos</h2>
+            <table>
+                <caption>Onde me encontrar</caption>
+                    <thead>
+                        <th scope="col">redes</th>
+                        <th scope="col">Links</th>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Instagram</td>
+                                <td> 
+                                    <a href="https://www.instagram.com/jvitor_borgez?igsh=MXNtZGRlejRoZjhmYg==" target="_blank">Link do Instagram</a>
+                                </td>   
+                        </tr>
+                        <tr>
+                            <td>Email</td>
+                                <td>
+                                    <a href="https://mail.google.com/mail/u/0/?hl=pt-BR#inbox?compose=GTvVlcSMTFPfhjRBnkQtMsRSWlhSzdqvwkHbHpmbMNjMxDldlzDPhwFBRpHhkCvrNtbKSDlsdxmxL" target="_blank">email</a>
+                                </td>
+                        </tr>
+                    </tbody>
+            </table>
+    
+            <p class="perfil-rodape__extras" id="msg-visita" role="status"></p>
+            <p class="perfil-rodape__copy">
+               © <span id="rodape-ano"></span> joao vitor batista Borges
+            </p>
+    </footer>
+   
+    <button type="button" id="btn-voltar-topo" class="btn-voltar-topo escondendo" aria-label="Voltar ao topo">↑</button>
+
+
+</body>
+</html>
